@@ -54,11 +54,17 @@ par son `.htaccess` et contient, si besoin, les demandes dont l'email n'a pas pu
 - Logo et fond d'accueil issus de la charte graphique HDSB (`assets/img/`).
 - Police Montserrat (SIL Open Font License, voir `assets/fonts/OFL.txt`), hébergée localement.
 
-## Ajouter une réalisation
+## Réalisations et journaux de chantier
 
-1. Créer la page de l'article (copier `realisation-man-tgm-18-320-vehicule-expedition.html`) et
-   déposer ses photos dans `assets/img/` (WebP + JPEG).
-2. Ajouter une entrée dans `realisations.json` (page, titre, résumé, image, alt, étiquettes, date).
-3. Lancer `python3 outils/generer-realisations.py` : la galerie de l'accueil (3 dernières) et la page
-   `realisations.html` (toutes) sont régénérées en HTML statique.
-4. Ajouter la page au `sitemap.xml` et à `llms.txt`.
+Toutes les réalisations sont décrites dans `realisations.json`. Chaque camion a un identifiant
+« #numéro client » (ex. « #1 Famille G ») et un journal d'étapes (date, titre, texte, photos).
+
+- **Ajouter une étape à un camion** : déposer les photos dans `assets/img/` (WebP + JPEG, noms
+  descriptifs), ajouter un bloc dans le `journal` du projet, puis lancer
+  `python3 outils/generer-realisations.py`. Le journal de l'article (étape la plus récente en haut)
+  et les cartes de l'accueil et de `realisations.html` (« Mis à jour le … ») sont régénérés.
+  Mettre à jour l'« État » de la fiche projet dans l'article, le `sitemap.xml` (images, lastmod)
+  et `llms.txt`.
+- **Ajouter un nouveau camion** : copier la page `realisation-man-tgm-18-320-vehicule-expedition.html`
+  (garder le bloc `<!-- JOURNAL:DEBUT -->`), ajouter une entrée dans `realisations.json` avec le
+  numéro suivant, lancer le script, puis ajouter la page au `sitemap.xml` et à `llms.txt`.
