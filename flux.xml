@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>HDSB Expédition : actualités et chantiers</title>
+  <link>https://hdsb-xp.com/actualites.html</link>
+  <atom:link href="https://hdsb-xp.com/flux.xml" rel="self" type="application/rss+xml"/>
+  <description>Actualités d'HDSB Expédition : avancement des chantiers de véhicules d'expédition, salons et annonces.</description>
+  <language>fr-FR</language>
+  <lastBuildDate>Mon, 30 Nov 2026 09:00:00 +0100</lastBuildDate>
+  <item>
+    <title>#1 Famille G · Aménagement de la soute technique : installation du matériel Victron Energy</title>
+    <link>https://hdsb-xp.com/realisation-man-tgm-18-320-vehicule-expedition.html#etape-2</link>
+    <guid isPermaLink="false">2026-11-30 #1 Famille G · Aménagement de la soute technique : installation du matériel Victron Energy</guid>
+    <pubDate>Mon, 30 Nov 2026 09:00:00 +0100</pubDate>
+    <category>Chantier #1 Famille G</category>
+    <description>Le chantier passe à l'aménagement de la soute technique, cœur de l'autonomie électrique du véhicule. Le matériel Victron Energy est préparé puis installé sur une structure en profilés aluminium : combinés…</description>
+  </item>
+  <item>
+    <title>#2 Famille R · Montage du faux-châssis acier S355 sur pivots et essai de croisement de pont</title>
+    <link>https://hdsb-xp.com/realisation-man-tgm-18-320-faux-chassis-pivots.html#etape-1</link>
+    <guid isPermaLink="false">2026-11-30 #2 Famille R · Montage du faux-châssis acier S355 sur pivots et essai de croisement de pont</guid>
+    <pubDate>Mon, 30 Nov 2026 09:00:00 +0100</pubDate>
+    <category>Chantier #2 Famille R</category>
+    <description>Le faux-châssis mécano-soudé en acier S355 est levé puis ajusté sur le châssis du MAN TGM 18.320. À la différence du projet #1 Famille G, fixé par brides, il est monté sur pivots. Le camion est ensuite mis en torsion…</description>
+  </item>
+  <item>
+    <title>#1 Famille G · Préparation du porteur et fabrication des structures</title>
+    <link>https://hdsb-xp.com/realisation-man-tgm-18-320-vehicule-expedition.html#etape-1</link>
+    <guid isPermaLink="false">2026-11-11 #1 Famille G · Préparation du porteur et fabrication des structures</guid>
+    <pubDate>Wed, 11 Nov 2026 09:00:00 +0100</pubDate>
+    <category>Chantier #1 Famille G</category>
+    <description>Fabrication dans notre atelier du faux-châssis en acier S355, de la galerie de toit en aluminium destinée aux panneaux photovoltaïques, de l'arceau de cabine avec rampe de phares et échelle d'accès, puis de la face…</description>
+  </item>
+  <item>
+    <title>Bienvenue sur le site d'HDSB Expédition</title>
+    <link>https://hdsb-xp.com/</link>
+    <guid isPermaLink="false">2026-10-15 Bienvenue sur le site d'HDSB Expédition</guid>
+    <pubDate>Thu, 15 Oct 2026 09:00:00 +0100</pubDate>
+    <category>Annonce</category>
+    <description>HDSB Expédition lance son site internet. Vous y trouverez nos savoir-faire, nos réalisations en atelier et l'agenda des salons où nous rencontrer. Pour toute demande, notre formulaire de contact vous met directement en relation avec José et Fred.</description>
+  </item>
+  <item>
+    <title>#3 Famille M · Livraison du porteur à l'atelier</title>
+    <link>https://hdsb-xp.com/realisation-man-le-220-vehicule-expedition-occasion.html#etape-1</link>
+    <guid isPermaLink="false">2026-07-15 #3 Famille M · Livraison du porteur à l'atelier</guid>
+    <pubDate>Wed, 15 Jul 2026 09:00:00 +0100</pubDate>
+    <category>Chantier #3 Famille M</category>
+    <description>Le MAN LE 220 d'occasion, ancienne saleuse restaurée, arrive sur porte-char à notre atelier de Sernhac. Le porteur est déchargé : le chantier peut commencer, avec la création du faux-châssis, de la cellule, des fenêtres…</description>
+  </item>
+</channel>
+</rss>

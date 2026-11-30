@@ -1,0 +1,16 @@
+[
+  {
+    "date": "2026-10-15",
+    "titre": "Bienvenue sur le site d'HDSB Expédition",
+    "texte": "HDSB Expédition lance son site internet. Vous y trouverez nos savoir-faire, nos réalisations en atelier et l'agenda des salons où nous rencontrer. Pour toute demande, notre formulaire de contact vous met directement en relation avec José et Fred.",
+    "lien": "./",
+    "categorie": "Annonce",
+    "photo": {
+      "image": "atelier-hdsb-expedition-sernhac",
+      "largeur": 1200,
+      "hauteur": 1600,
+      "alt": "Atelier HDSB Expédition à Sernhac, près de Nîmes",
+      "legende": ""
+    }
+  }
+]

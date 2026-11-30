@@ -11,6 +11,11 @@ Blocs remplacés dans les pages HTML :
       journal de chantier de la réalisation dont la page contient le bloc
       (étapes de la plus récente à la plus ancienne, numérotées dans l'ordre chronologique).
 
+  <!-- ACTUALITES:DEBUT limite=3 --> ... <!-- ACTUALITES:FIN -->
+      flux d'actualités : annonces d'actualites.json + chaque étape de chantier de
+      realisations.json (une étape publiée = une actualité), de la plus récente à la plus ancienne.
+Le flux RSS flux.xml est réécrit à chaque exécution.
+
 Chaque réalisation porte un identifiant « #<numero> <client> » (ex. « #1 Famille G »),
 affiché sur sa carte et en tête de son journal. Tout est écrit en HTML statique :
 moteurs de recherche et assistants IA lisent le contenu sans exécuter de JavaScript.
@@ -108,6 +113,74 @@ def journal(r):
     return lignes
 
 
+SITE = 'https://hdsb-xp.com/'
+JOURS_RSS = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
+MOIS_RSS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
+
+
+def resume(texte, n=220):
+    return texte if len(texte) <= n else texte[:n].rsplit(' ', 1)[0].rstrip(' ,;:') + '…'
+
+
+def flux_actualites(realisations, annonces):
+    """Liste unique d'actualités : annonces manuelles + étapes de chantier."""
+    items = []
+    for a in annonces:
+        items.append({'date': a['date'], 'libelle': a.get('date_libelle') or date_fr(a['date']),
+                      'flou': bool(a.get('date_libelle')), 'categorie': a.get('categorie', 'Annonce'),
+                      'titre': a['titre'], 'texte': a['texte'], 'lien': a.get('lien', 'actualites.html'),
+                      'photo': a.get('photo')})
+    for r in realisations:
+        for n, s in enumerate(sorted(r.get('journal', []), key=lambda x: x['date']), start=1):
+            items.append({'date': s['date'], 'libelle': libelle(s), 'flou': bool(s.get('date_libelle')),
+                          'categorie': f'Chantier {identifiant(r)}',
+                          'titre': f'{identifiant(r)} · {s["titre"]}', 'texte': resume(s['texte']),
+                          'lien': f'{r["page"]}#etape-{n}', 'photo': (s.get('photos') or [None])[0]})
+    return sorted(items, key=lambda i: i['date'], reverse=True)
+
+
+def carte_actu(a):
+    lignes = ['<article class="news-card">', f'  <a href="{e(a["lien"])}">']
+    if a.get('photo'):
+        p = a['photo']
+        lignes += ['    ' + l for l in image(p['image'], p['largeur'], p['hauteur'], p['alt'])]
+    dt = a['date'][:4] if a['flou'] else a['date']
+    lignes += [
+        '    <div class="news-card-body">',
+        f'      <span class="news-card-meta"><span class="news-card-cat">{e(a["categorie"])}</span> · <time datetime="{e(dt)}">{e(a["libelle"])}</time></span>',
+        f'      <h3>{e(a["titre"])}</h3>',
+        f'      <p>{e(a["texte"])}</p>',
+        '      <span class="project-card-more">Lire la suite →</span>',
+        '    </div>',
+        '  </a>',
+        '</article>',
+    ]
+    return lignes
+
+
+def ecrire_rss(items):
+    def pub(iso):
+        import datetime
+        d = datetime.date.fromisoformat(iso)
+        return f'{JOURS_RSS[d.weekday()]}, {d.day:02d} {MOIS_RSS[d.month - 1]} {d.year} 09:00:00 +0100'
+    x = lambda t: html.escape(str(t), quote=False)
+    lien_abs = lambda l: SITE if l in ('./', '') else SITE + l.lstrip('./')
+    corps = []
+    for a in items:
+        corps += ['  <item>', f'    <title>{x(a["titre"])}</title>', f'    <link>{x(lien_abs(a["lien"]))}</link>',
+                  f'    <guid isPermaLink="false">{x(a["date"] + " " + a["titre"])}</guid>',
+                  f'    <pubDate>{pub(a["date"])}</pubDate>', f'    <category>{x(a["categorie"])}</category>',
+                  f'    <description>{x(a["texte"])}</description>', '  </item>']
+    rss = ['<?xml version="1.0" encoding="UTF-8"?>',
+           '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">', '<channel>',
+           '  <title>HDSB Expédition : actualités et chantiers</title>', f'  <link>{SITE}actualites.html</link>',
+           f'  <atom:link href="{SITE}flux.xml" rel="self" type="application/rss+xml"/>',
+           "  <description>Actualités d'HDSB Expédition : avancement des chantiers de véhicules d'expédition, salons et annonces.</description>",
+           '  <language>fr-FR</language>',
+           f'  <lastBuildDate>{pub(items[0]["date"]) if items else ""}</lastBuildDate>'] + corps + ['</channel>', '</rss>', '']
+    (RACINE / 'flux.xml').write_text('\n'.join(rss), encoding='utf-8')
+
+
 def remplacer(texte, nom, rendu):
     motif = re.compile(r'(<!-- ' + nom + r':DEBUT(?: limite=(\d+))? -->\n)(.*?)(\s*<!-- ' + nom + r':FIN -->)', re.S)
 
@@ -123,10 +196,16 @@ def remplacer(texte, nom, rendu):
 def main():
     realisations = json.loads((RACINE / 'realisations.json').read_text(encoding='utf-8'))
     realisations.sort(key=derniere_maj, reverse=True)
+    fichier_actus = RACINE / 'actualites.json'
+    annonces = json.loads(fichier_actus.read_text(encoding='utf-8')) if fichier_actus.exists() else []
+    actus = flux_actualites(realisations, annonces)
+    ecrire_rss(actus)
     for page in sorted(RACINE.glob('*.html')):
         texte = page.read_text(encoding='utf-8')
         nouveau = remplacer(texte, 'REALISATIONS',
                             lambda limite: [l for r in (realisations[:limite] if limite else realisations) for l in carte(r)])
+        nouveau = remplacer(nouveau, 'ACTUALITES',
+                            lambda limite: [l for a in (actus[:limite] if limite else actus) for l in carte_actu(a)])
         projet = next((r for r in realisations if r['page'] == page.name), None)
         if projet:
             nouveau = remplacer(nouveau, 'JOURNAL', lambda _: journal(projet))

@@ -70,3 +70,11 @@ Toutes les réalisations sont décrites dans `realisations.json`. Chaque camion 
 - **Ajouter un nouveau camion** : copier la page `realisation-man-tgm-18-320-vehicule-expedition.html`
   (garder le bloc `<!-- JOURNAL:DEBUT -->`), ajouter une entrée dans `realisations.json` avec le
   numéro suivant, lancer le script, puis ajouter la page au `sitemap.xml` et à `llms.txt`.
+
+## Fil d'actualités
+
+Le fil (page `actualites.html`, bloc « Dernières nouvelles » de l'accueil, flux RSS `flux.xml`)
+est généré par `python3 outils/generer-realisations.py` à partir de :
+- chaque étape de chantier de `realisations.json` (une étape publiée = une actualité) ;
+- les annonces hors chantier de `actualites.json` (date, titre, texte, lien, catégorie,
+  `date_libelle` et `photo` facultatifs).
