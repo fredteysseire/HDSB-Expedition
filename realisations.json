@@ -9,16 +9,38 @@
     "largeur": 1600,
     "hauteur": 1200,
     "alt": "Véhicule d'expédition MAN TGM 18.320 4x4 avec cellule habitable, arceau de toit et rampe de phares dans l'atelier HDSB Expédition",
-    "etiquettes": ["MAN TGM 18.320", "4x4", "En cours"],
+    "etiquettes": [
+      "MAN TGM 18.320",
+      "4x4",
+      "En cours"
+    ],
     "journal": [
       {
         "date": "2026-11-11",
         "titre": "Préparation du porteur et fabrication des structures",
         "texte": "Fabrication dans notre atelier du faux-châssis en acier S355, de la galerie de toit en aluminium destinée aux panneaux photovoltaïques, de l'arceau de cabine avec rampe de phares et échelle d'accès, puis de la face arrière avec porte-roue de secours, coffres en aluminium larmé et pare-chocs tubulaire. La cellule habitable est posée sur le porteur.",
         "photos": [
-          {"image": "man-tgm-18-320-galerie-toit-aluminium", "largeur": 1200, "hauteur": 1600, "alt": "Galerie de toit en aluminium marquée HDSB, support des panneaux photovoltaïques, en fabrication devant le MAN TGM 18.320 4x4", "legende": "Galerie de toit en aluminium, marquée HDSB, qui accueillera les panneaux photovoltaïques."},
-          {"image": "man-tgm-18-320-porte-roue-arriere", "largeur": 1200, "hauteur": 1600, "alt": "Arrière du camion d'expédition MAN TGM 18.320 : porte-roue de secours, coffres de toit en aluminium larmé, panneaux perforés et pare-chocs tubulaire", "legende": "Face arrière : porte-roue de secours, coffres en aluminium larmé, panneaux perforés et pare-chocs tubulaire."},
-          {"image": "realisation-man-tgm-4x4", "largeur": 1600, "hauteur": 1067, "alt": "MAN TGM 18.320 4x4 avec cellule d'expédition et galerie de toit dans l'atelier HDSB Expédition à Sernhac", "legende": "Le porteur et sa cellule dans l'atelier de Sernhac."}
+          {
+            "image": "man-tgm-18-320-galerie-toit-aluminium",
+            "largeur": 1200,
+            "hauteur": 1600,
+            "alt": "Galerie de toit en aluminium marquée HDSB, support des panneaux photovoltaïques, en fabrication devant le MAN TGM 18.320 4x4",
+            "legende": "Galerie de toit en aluminium, marquée HDSB, qui accueillera les panneaux photovoltaïques."
+          },
+          {
+            "image": "man-tgm-18-320-porte-roue-arriere",
+            "largeur": 1200,
+            "hauteur": 1600,
+            "alt": "Arrière du camion d'expédition MAN TGM 18.320 : porte-roue de secours, coffres de toit en aluminium larmé, panneaux perforés et pare-chocs tubulaire",
+            "legende": "Face arrière : porte-roue de secours, coffres en aluminium larmé, panneaux perforés et pare-chocs tubulaire."
+          },
+          {
+            "image": "realisation-man-tgm-4x4",
+            "largeur": 1600,
+            "hauteur": 1067,
+            "alt": "MAN TGM 18.320 4x4 avec cellule d'expédition et galerie de toit dans l'atelier HDSB Expédition à Sernhac",
+            "legende": "Le porteur et sa cellule dans l'atelier de Sernhac."
+          }
         ]
       },
       {
@@ -26,8 +48,87 @@
         "titre": "Aménagement de la soute technique : installation du matériel Victron Energy",
         "texte": "Le chantier passe à l'aménagement de la soute technique, cœur de l'autonomie électrique du véhicule. Le matériel Victron Energy est préparé puis installé sur une structure en profilés aluminium : combinés onduleurs-chargeurs MultiPlus, régulateurs solaires SmartSolar MPPT 150/45 et 100/30 reliés aux panneaux photovoltaïques du toit, chargeurs DC/DC Orion XS 1400, BMS Lynx Smart 1000 et répartiteur Lynx Distributor.",
         "photos": [
-          {"image": "man-tgm-18-320-soute-technique-victron", "largeur": 1600, "hauteur": 1200, "alt": "Soute technique du MAN TGM 18.320 en cours d'aménagement : onduleurs-chargeurs Victron MultiPlus et régulateurs solaires SmartSolar MPPT montés sur une structure en profilés aluminium", "legende": "La soute technique : onduleurs-chargeurs MultiPlus et régulateurs solaires SmartSolar MPPT en place."},
-          {"image": "man-tgm-18-320-materiel-victron-energy", "largeur": 1200, "hauteur": 1600, "alt": "Matériel Victron Energy préparé à l'atelier HDSB : MultiPlus, SmartSolar MPPT 150/45 et 100/30, Orion XS 1400, Lynx Smart BMS 1000 et Lynx Distributor", "legende": "Préparation du matériel Victron Energy à l'atelier avant installation."}
+          {
+            "image": "man-tgm-18-320-soute-technique-victron",
+            "largeur": 1600,
+            "hauteur": 1200,
+            "alt": "Soute technique du MAN TGM 18.320 en cours d'aménagement : onduleurs-chargeurs Victron MultiPlus et régulateurs solaires SmartSolar MPPT montés sur une structure en profilés aluminium",
+            "legende": "La soute technique : onduleurs-chargeurs MultiPlus et régulateurs solaires SmartSolar MPPT en place."
+          },
+          {
+            "image": "man-tgm-18-320-materiel-victron-energy",
+            "largeur": 1200,
+            "hauteur": 1600,
+            "alt": "Matériel Victron Energy préparé à l'atelier HDSB : MultiPlus, SmartSolar MPPT 150/45 et 100/30, Orion XS 1400, Lynx Smart BMS 1000 et Lynx Distributor",
+            "legende": "Préparation du matériel Victron Energy à l'atelier avant installation."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "numero": 2,
+    "client": "Famille R",
+    "page": "realisation-man-tgm-18-320-faux-chassis-pivots.html",
+    "titre": "MAN TGM 18.320 4x4 sur faux-châssis acier S355 à pivots",
+    "resume": "Faux-châssis en acier S355 monté sur pivots et essai de croisement de pont avant thermolaquage : préparation d'un poids lourd MAN TGM 18.320 4x4 en véhicule d'expédition.",
+    "image": "man-tgm-18-320-famille-r-faux-chassis-acier-s355",
+    "largeur": 1600,
+    "hauteur": 1200,
+    "alt": "MAN TGM 18.320 4x4 équipé de son faux-châssis en acier S355 sur pivots, projet #2 HDSB Expédition",
+    "etiquettes": [
+      "MAN TGM 18.320",
+      "4x4",
+      "En cours"
+    ],
+    "journal": [
+      {
+        "date": "2026-11-30",
+        "titre": "Montage du faux-châssis acier S355 sur pivots et essai de croisement de pont",
+        "texte": "Le faux-châssis mécano-soudé en acier S355 est levé puis ajusté sur le châssis du MAN TGM 18.320. À la différence du projet #1 Famille G, fixé par brides, il est monté sur pivots. Le camion est ensuite mis en torsion, en croisement de pont, pour valider le débattement avant le départ du faux-châssis au thermolaquage.",
+        "photos": [
+          {
+            "image": "man-tgm-18-320-famille-r-croisement-de-pont",
+            "largeur": 1200,
+            "hauteur": 1600,
+            "alt": "Essai de croisement de pont : MAN TGM 18.320 4x4 en torsion avec son faux-châssis en acier S355 sur pivots",
+            "legende": "Essai de croisement de pont : le camion en torsion avec son faux-châssis."
+          },
+          {
+            "image": "man-tgm-18-320-famille-r-levage-faux-chassis",
+            "largeur": 1200,
+            "hauteur": 1600,
+            "alt": "Levage du faux-châssis en acier S355 au chariot élévateur pour sa mise en place sur le MAN TGM 18.320",
+            "legende": "Levage du faux-châssis pour sa mise en place sur le porteur."
+          },
+          {
+            "image": "man-tgm-18-320-famille-r-faux-chassis-mecano-soude",
+            "largeur": 1200,
+            "hauteur": 1600,
+            "alt": "Faux-châssis mécano-soudé en acier S355 au premier plan, MAN TGM 18.320 dans l'atelier HDSB",
+            "legende": "Le faux-châssis mécano-soudé en acier S355, avant pose."
+          },
+          {
+            "image": "man-tgm-18-320-famille-r-ajustement-faux-chassis",
+            "largeur": 1200,
+            "hauteur": 1600,
+            "alt": "Ajustement du faux-châssis sur le châssis du MAN TGM 18.320 par l'équipe HDSB Expédition",
+            "legende": "Ajustement du faux-châssis sur le châssis du porteur."
+          },
+          {
+            "image": "man-tgm-18-320-famille-r-pivot-faux-chassis",
+            "largeur": 1200,
+            "hauteur": 1600,
+            "alt": "Pivot de liaison entre le faux-châssis en acier S355 et le châssis du MAN TGM 18.320",
+            "legende": "Détail d'un pivot de liaison entre faux-châssis et châssis."
+          },
+          {
+            "image": "man-tgm-18-320-famille-r-chassis-porteur",
+            "largeur": 1200,
+            "hauteur": 1600,
+            "alt": "Châssis porteur du MAN TGM 18.320 en préparation, réservoir et faisceaux, dans l'atelier HDSB",
+            "legende": "Préparation du châssis porteur, le projet #1 en arrière-plan."
+          }
         ]
       }
     ]
