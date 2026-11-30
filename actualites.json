@@ -12,5 +12,19 @@
       "alt": "Atelier HDSB Expédition à Sernhac, près de Nîmes",
       "legende": ""
     }
+  },
+  {
+    "date": "2026-11-15",
+    "categorie": "Salon",
+    "titre": "Retour sur le Vanlife Expo Bordeaux 2026",
+    "texte": "Les 14 et 15 novembre, HDSB Expédition exposait au Vanlife Expo de Bordeaux avec un MAN TGM 18.320 4x4 aménagé dans notre atelier. Merci à tous les visiteurs venus découvrir le camion et échanger avec José et Fred sur leurs projets de véhicule d'expédition.",
+    "lien": "actualites.html#salon-vanlife-bordeaux-2026",
+    "photo": {
+      "image": "salon-vanlife-expo-bordeaux-2026-man-tgm-hdsb",
+      "largeur": 1200,
+      "hauteur": 1600,
+      "alt": "MAN TGM 18.320 4x4 HDSB Expédition exposé au Vanlife Expo Bordeaux 2026, à côté du kakémono « Camion d'expédition sur mesure »",
+      "legende": ""
+    }
   }
 ]
