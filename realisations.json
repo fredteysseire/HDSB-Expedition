@@ -132,5 +132,44 @@
         ]
       }
     ]
+  },
+  {
+    "numero": 3,
+    "client": "Famille M",
+    "page": "realisation-man-le-220-vehicule-expedition-occasion.html",
+    "titre": "MAN LE 220 d'occasion transformé en véhicule d'expédition",
+    "resume": "Une ancienne sableuse restaurée devient véhicule d'expédition : faux-châssis, cellule, fenêtres Outbound, coffres de rangement et galerie de toit.",
+    "image": "man-le-220-famille-m-livraison-porte-char",
+    "largeur": 1200,
+    "hauteur": 1600,
+    "alt": "Camion MAN LE 220 d'occasion livré sur porte-char à l'atelier HDSB Expédition, projet #3",
+    "etiquettes": [
+      "MAN LE 220",
+      "Occasion",
+      "En cours"
+    ],
+    "journal": [
+      {
+        "date": "2026-11-30",
+        "titre": "Livraison du porteur à l'atelier",
+        "texte": "Le MAN LE 220 d'occasion, ancienne sableuse restaurée, arrive sur porte-char à notre atelier de Sernhac. Le porteur est déchargé : le chantier peut commencer, avec la création du faux-châssis, de la cellule, des fenêtres Outbound, des coffres de rangement et de la galerie de toit.",
+        "photos": [
+          {
+            "image": "man-le-220-famille-m-livraison-porte-char",
+            "largeur": 1200,
+            "hauteur": 1600,
+            "alt": "MAN LE 220 d'occasion arrimé sur un porte-char, à son arrivée à l'atelier HDSB Expédition",
+            "legende": "Arrivée du MAN LE 220 sur porte-char."
+          },
+          {
+            "image": "man-le-220-famille-m-dechargement-porteur",
+            "largeur": 1200,
+            "hauteur": 1600,
+            "alt": "Déchargement du châssis-cabine MAN LE 220 d'occasion du porte-char devant l'atelier HDSB",
+            "legende": "Déchargement du porteur devant l'atelier."
+          }
+        ]
+      }
+    ]
   }
 ]

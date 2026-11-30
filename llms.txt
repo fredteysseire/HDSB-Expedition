@@ -49,6 +49,7 @@ Toutes les fabrications sont réalisées dans l'atelier de Sernhac. Chaque proje
 
 ## Réalisations
 
+- Projet #3 Famille M, camion MAN LE 220 d'occasion (ancienne sableuse restaurée) transformé en véhicule d'expédition : faux-châssis, cellule, fenêtres Outbound, coffres de rangement, galerie de toit ; porteur livré à l'atelier : https://hdsb-xp.com/realisation-man-le-220-vehicule-expedition-occasion.html
 - Projet #2 Famille R, MAN TGM 18.320 4x4 en cours de préparation : faux-châssis en acier S355 monté sur pivots (et non à brides comme le projet #1), essai de croisement de pont avant thermolaquage : https://hdsb-xp.com/realisation-man-tgm-18-320-faux-chassis-pivots.html
 - Projet #1 Famille G, MAN TGM 18.320 4x4 en cours de préparation et d'aménagement en véhicule d'expédition (journal de chantier en ligne ; étape en cours au 30 novembre 2026 : aménagement de la soute technique avec installation du matériel Victron Energy : MultiPlus, SmartSolar MPPT, Orion XS, Lynx Smart BMS, Lynx Distributor) : faux-châssis en acier S355, galerie de toit en aluminium marquée HDSB servant de support aux panneaux photovoltaïques, cellule habitable, arceau de toit avec rampe de quatre phares et échelle, porte-roue de secours arrière, coffres de toit en aluminium larmé, panneaux arrière perforés, pare-chocs arrière tubulaire.
 
