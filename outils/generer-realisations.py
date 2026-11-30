@@ -39,6 +39,22 @@ def derniere_maj(r):
     return max([s['date'] for s in r.get('journal', [])] or [r.get('date', '')])
 
 
+def libelle(etape):
+    """Date affichée d'une étape : « date_libelle » si présent (ex. « Été 2026 »,
+    date volontairement imprécise), sinon la date complète. « date » sert au tri."""
+    return etape.get('date_libelle') or date_fr(etape['date'])
+
+
+def libelle_maj(r):
+    etapes = sorted(r.get('journal', []), key=lambda s: s['date'])
+    return libelle(etapes[-1]) if etapes else date_fr(r.get('date', ''))
+
+
+def prefixe_maj(r):
+    etapes = sorted(r.get('journal', []), key=lambda s: s['date'])
+    return 'Mis à jour en' if etapes and etapes[-1].get('date_libelle') else 'Mis à jour le'
+
+
 def image(nom, largeur, hauteur, alt):
     return [
         '<picture>',
@@ -57,7 +73,7 @@ def carte(r):
         f'      <span class="project-card-tag">{tags}</span>',
         f'      <h3>{e(r["titre"])}</h3>',
         f'      <p>{e(r["resume"])}</p>',
-        f'      <span class="project-card-update">Mis à jour le {date_fr(derniere_maj(r))}</span>',
+        f'      <span class="project-card-update">{prefixe_maj(r)} {e(libelle_maj(r)).lower() if prefixe_maj(r).endswith("en") else e(libelle_maj(r))}</span>',
         '      <span class="project-card-more">Lire l\'article →</span>',
         '    </div>',
         '  </a>',
@@ -68,14 +84,14 @@ def carte(r):
 
 def journal(r):
     etapes = list(enumerate(sorted(r.get('journal', []), key=lambda s: s['date']), start=1))
-    lignes = [f'<p class="journal-meta">{e(identifiant(r))} · {len(etapes)} étape(s) · dernière mise à jour le {date_fr(derniere_maj(r))}</p>',
+    lignes = [f'<p class="journal-meta">{e(identifiant(r))} · {len(etapes)} étape(s) · dernière mise à jour {("en " + libelle_maj(r).lower()) if prefixe_maj(r).endswith("en") else ("le " + libelle_maj(r))}</p>',
               '<ol class="journal" reversed>']
     for n, s in reversed(etapes):
         lignes += [
             f'  <li class="journal-step" id="etape-{n}">',
             '    <div class="journal-head">',
             f'      <span class="journal-num">Étape {n}</span>',
-            f'      <time datetime="{e(s["date"])}">{date_fr(s["date"])}</time>',
+            f'      <time datetime="{e(s["date"][:4] if s.get("date_libelle") else s["date"])}">{e(libelle(s))}</time>',
             '    </div>',
             f'    <h3>{e(s["titre"])}</h3>',
             f'    <p>{e(s["texte"])}</p>',

@@ -63,6 +63,8 @@ Toutes les réalisations sont décrites dans `realisations.json`. Chaque camion 
   descriptifs), ajouter un bloc dans le `journal` du projet, puis lancer
   `python3 outils/generer-realisations.py`. Le journal de l'article (étape la plus récente en haut)
   et les cartes de l'accueil et de `realisations.html` (« Mis à jour le … ») sont régénérés.
+  Pour une date volontairement imprécise, ajouter `"date_libelle": "Été 2026"` à l'étape :
+  ce texte est affiché, et `date` (ex. `2026-07-15`) ne sert qu'au classement.
   Mettre à jour l'« État » de la fiche projet dans l'article, le `sitemap.xml` (images, lastmod)
   et `llms.txt`.
 - **Ajouter un nouveau camion** : copier la page `realisation-man-tgm-18-320-vehicule-expedition.html`
