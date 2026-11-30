@@ -1,13 +1,35 @@
 [
   {
+    "numero": 1,
+    "client": "Famille G",
     "page": "realisation-man-tgm-18-320-vehicule-expedition.html",
     "titre": "MAN TGM 18.320 4x4 aménagé en véhicule d'expédition",
-    "resume": "Faux-châssis en acier S355, cellule habitable, arceau de toit avec rampe de phares et porte-roue arrière : préparation complète d'un poids lourd MAN TGM 18.320 4x4.",
+    "resume": "Faux-châssis en acier S355, cellule habitable, galerie de toit pour panneaux photovoltaïques et soute technique Victron Energy : préparation complète d'un poids lourd MAN TGM 18.320 4x4.",
     "image": "man-tgm-18-320-cellule-expedition",
     "largeur": 1600,
     "hauteur": 1200,
     "alt": "Véhicule d'expédition MAN TGM 18.320 4x4 avec cellule habitable, arceau de toit et rampe de phares dans l'atelier HDSB Expédition",
     "etiquettes": ["MAN TGM 18.320", "4x4", "En cours"],
-    "date": "2026-11-11"
+    "journal": [
+      {
+        "date": "2026-11-11",
+        "titre": "Préparation du porteur et fabrication des structures",
+        "texte": "Fabrication dans notre atelier du faux-châssis en acier S355, de la galerie de toit en aluminium destinée aux panneaux photovoltaïques, de l'arceau de cabine avec rampe de phares et échelle d'accès, puis de la face arrière avec porte-roue de secours, coffres en aluminium larmé et pare-chocs tubulaire. La cellule habitable est posée sur le porteur.",
+        "photos": [
+          {"image": "man-tgm-18-320-galerie-toit-aluminium", "largeur": 1200, "hauteur": 1600, "alt": "Galerie de toit en aluminium marquée HDSB, support des panneaux photovoltaïques, en fabrication devant le MAN TGM 18.320 4x4", "legende": "Galerie de toit en aluminium, marquée HDSB, qui accueillera les panneaux photovoltaïques."},
+          {"image": "man-tgm-18-320-porte-roue-arriere", "largeur": 1200, "hauteur": 1600, "alt": "Arrière du camion d'expédition MAN TGM 18.320 : porte-roue de secours, coffres de toit en aluminium larmé, panneaux perforés et pare-chocs tubulaire", "legende": "Face arrière : porte-roue de secours, coffres en aluminium larmé, panneaux perforés et pare-chocs tubulaire."},
+          {"image": "realisation-man-tgm-4x4", "largeur": 1600, "hauteur": 1067, "alt": "MAN TGM 18.320 4x4 avec cellule d'expédition et galerie de toit dans l'atelier HDSB Expédition à Sernhac", "legende": "Le porteur et sa cellule dans l'atelier de Sernhac."}
+        ]
+      },
+      {
+        "date": "2026-11-30",
+        "titre": "Aménagement de la soute technique : installation du matériel Victron Energy",
+        "texte": "Le chantier passe à l'aménagement de la soute technique, cœur de l'autonomie électrique du véhicule. Le matériel Victron Energy est préparé puis installé sur une structure en profilés aluminium : combinés onduleurs-chargeurs MultiPlus, régulateurs solaires SmartSolar MPPT 150/45 et 100/30 reliés aux panneaux photovoltaïques du toit, chargeurs DC/DC Orion XS 1400, BMS Lynx Smart 1000 et répartiteur Lynx Distributor.",
+        "photos": [
+          {"image": "man-tgm-18-320-soute-technique-victron", "largeur": 1600, "hauteur": 1200, "alt": "Soute technique du MAN TGM 18.320 en cours d'aménagement : onduleurs-chargeurs Victron MultiPlus et régulateurs solaires SmartSolar MPPT montés sur une structure en profilés aluminium", "legende": "La soute technique : onduleurs-chargeurs MultiPlus et régulateurs solaires SmartSolar MPPT en place."},
+          {"image": "man-tgm-18-320-materiel-victron-energy", "largeur": 1200, "hauteur": 1600, "alt": "Matériel Victron Energy préparé à l'atelier HDSB : MultiPlus, SmartSolar MPPT 150/45 et 100/30, Orion XS 1400, Lynx Smart BMS 1000 et Lynx Distributor", "legende": "Préparation du matériel Victron Energy à l'atelier avant installation."}
+        ]
+      }
+    ]
   }
 ]
