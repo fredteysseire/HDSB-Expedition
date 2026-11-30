@@ -63,6 +63,34 @@
             "legende": "Préparation du matériel Victron Energy à l'atelier avant installation."
           }
         ]
+      },
+      {
+        "date": "2026-11-15",
+        "titre": "Présentation au Vanlife Expo Bordeaux",
+        "texte": "Les 14 et 15 novembre, le MAN TGM 18.320 4x4 de la Famille G était exposé sur le stand HDSB Expédition au Vanlife Expo de Bordeaux, au Parc des Expositions. Merci à tous les visiteurs venus découvrir le camion et échanger avec José et Fred sur leurs projets de véhicule d'expédition.",
+        "photos": [
+          {
+            "image": "salon-vanlife-expo-bordeaux-2026-man-tgm-hdsb",
+            "largeur": 1200,
+            "hauteur": 1600,
+            "alt": "MAN TGM 18.320 4x4 du projet #1 Famille G exposé par HDSB Expédition au Vanlife Expo Bordeaux 2026",
+            "legende": "Le MAN TGM 18.320 sur le stand HDSB."
+          },
+          {
+            "image": "salon-vanlife-expo-bordeaux-2026-stand-hdsb",
+            "largeur": 1200,
+            "hauteur": 1600,
+            "alt": "Stand HDSB Expédition au Vanlife Expo Bordeaux 2026 avec le camion d'expédition MAN TGM 18.320 du projet #1",
+            "legende": "Installation du stand."
+          },
+          {
+            "image": "salon-vanlife-expo-bordeaux-2026-preparation-stand",
+            "largeur": 1200,
+            "hauteur": 1600,
+            "alt": "Pose du logo HDSB Expédition sur la cellule du MAN TGM 18.320 avant l'ouverture du Vanlife Expo Bordeaux",
+            "legende": "Pose du logo HDSB sur la cellule."
+          }
+        ]
       }
     ]
   },
