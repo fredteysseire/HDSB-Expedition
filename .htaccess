@@ -48,6 +48,9 @@ AddDefaultCharset UTF-8
 AddType font/woff2 .woff2
 AddType image/webp .webp
 AddCharset UTF-8 .txt .xml
+<Files "flux.xml">
+ForceType application/rss+xml
+</Files>
 </IfModule>
 
 <IfModule mod_deflate.c>

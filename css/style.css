@@ -942,3 +942,26 @@ form .row { display: grid; grid-template-columns: 1fr 1fr; gap: 0 20px; }
 
 .project-card-update { display: block; font-size: 0.78rem; color: var(--muted); margin-bottom: 0.8rem; }
 .project-code { color: var(--nogaro-light); }
+
+/* ---------- Fil d'actualités (généré : annonces + étapes de chantier) ---------- */
+.news-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+}
+.news-card {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: border-color 0.2s, transform 0.2s;
+}
+.news-card:hover { border-color: var(--nogaro); transform: translateY(-3px); }
+.news-card a { display: flex; flex-direction: column; height: 100%; color: inherit; text-decoration: none; }
+.news-card img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; background: var(--mist); }
+.news-card-body { padding: 20px 22px 24px; display: flex; flex-direction: column; flex: 1; }
+.news-card-meta { font-size: 0.78rem; color: var(--muted); margin-bottom: 0.6rem; }
+.news-card-cat { font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--nogaro-light); }
+.news-card h3 { font-size: 1.05rem; margin-bottom: 0.5rem; }
+.news-card p { color: var(--muted); font-size: 0.92rem; margin-bottom: 1rem; flex: 1; }
+.news-card:hover .project-card-more { color: var(--ink); }
