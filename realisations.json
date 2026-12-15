@@ -99,7 +99,7 @@
     "client": "Famille R",
     "page": "realisation-man-tgm-18-320-faux-chassis-pivots.html",
     "titre": "MAN TGM 18.320 4x4 sur faux-châssis acier S355 à pivots",
-    "resume": "Faux-châssis en acier S355 monté sur pivots et essai de croisement de pont avant thermolaquage : préparation d'un poids lourd MAN TGM 18.320 4x4 en véhicule d'expédition.",
+    "resume": "Faux-châssis en acier S355 monté sur pivots, essai de croisement de pont, supports de pivots avec graisseurs et treuil arrière : préparation d'un poids lourd MAN TGM 18.320 4x4 en véhicule d'expédition.",
     "image": "man-tgm-18-320-famille-r-faux-chassis-acier-s355",
     "largeur": 1600,
     "hauteur": 1200,
@@ -156,6 +156,48 @@
             "hauteur": 1600,
             "alt": "Châssis porteur du MAN TGM 18.320 en préparation, réservoir et faisceaux, dans l'atelier HDSB",
             "legende": "Préparation du châssis porteur, le projet #1 en arrière-plan."
+          }
+        ]
+      },
+      {
+        "date": "2026-12-15",
+        "titre": "Équipement du châssis : supports de pivots, graisseurs et treuil",
+        "texte": "Le châssis du MAN TGM 18.320 reçoit ses supports de pivots, boulonnés sur les longerons, qui accueilleront le faux-châssis en acier S355. Des graisseurs sont installés sur les axes des pivots pour faciliter leur entretien et préserver leur libre articulation en tout-terrain. Un treuil est intégré dans un logement dédié à l'arrière du châssis.",
+        "photos": [
+          {
+            "image": "man-tgm-18-320-famille-r-supports-pivots",
+            "largeur": 1600,
+            "hauteur": 1200,
+            "alt": "Supports de pivots du faux-châssis à l'atelier HDSB, axes équipés de graisseurs, avant montage sur le MAN TGM 18.320",
+            "legende": "Les supports de pivots, axes équipés de graisseurs."
+          },
+          {
+            "image": "man-tgm-18-320-famille-r-pivot-arriere-chassis",
+            "largeur": 1200,
+            "hauteur": 1600,
+            "alt": "Support de pivot boulonné à l'arrière du châssis du MAN TGM 18.320 4x4, au-dessus d'un point de remorquage",
+            "legende": "Support de pivot boulonné sur le longeron arrière."
+          },
+          {
+            "image": "man-tgm-18-320-famille-r-treuil-arriere",
+            "largeur": 1600,
+            "hauteur": 1200,
+            "alt": "Treuil intégré dans son logement à l'arrière du châssis du MAN TGM 18.320, projet #2 HDSB Expédition",
+            "legende": "Le treuil installé dans son logement à l'arrière du châssis."
+          },
+          {
+            "image": "man-tgm-18-320-famille-r-chassis-equipe",
+            "largeur": 1200,
+            "hauteur": 1600,
+            "alt": "Châssis du MAN TGM 18.320 équipé de ses supports de pivots, vue depuis l'arrière vers la cabine",
+            "legende": "Le châssis équipé de ses supports, vu de l'arrière."
+          },
+          {
+            "image": "man-tgm-18-320-famille-r-chassis-pivots-graisseurs",
+            "largeur": 1200,
+            "hauteur": 1600,
+            "alt": "Châssis du MAN TGM 18.320 en cours d'équipement dans l'atelier HDSB, support de pivot boulonné sur le longeron",
+            "legende": "Le châssis en cours d'équipement dans l'atelier."
           }
         ]
       }
