@@ -99,7 +99,7 @@
     "client": "Famille R",
     "page": "realisation-man-tgm-18-320-faux-chassis-pivots.html",
     "titre": "MAN TGM 18.320 4x4 sur faux-châssis acier S355 à pivots",
-    "resume": "Faux-châssis en acier S355 monté sur pivots, essai de croisement de pont, supports de pivots avec graisseurs et treuil arrière, puis thermolaquage : préparation d'un poids lourd MAN TGM 18.320 4x4 en véhicule d'expédition.",
+    "resume": "Faux-châssis en acier S355 sur pivots, équipement du châssis, thermolaquage puis montage de la cellule : préparation d'un poids lourd MAN TGM 18.320 4x4 en véhicule d'expédition.",
     "image": "man-tgm-18-320-famille-r-faux-chassis-acier-s355",
     "largeur": 1600,
     "hauteur": 1200,
@@ -212,6 +212,34 @@
             "hauteur": 1600,
             "alt": "Faux-châssis acier thermolaqué noir du MAN TGM 18.320 4x4, projet #2 HDSB Expédition, avant retour à l'atelier pour montage",
             "legende": "Le faux-châssis après thermolaquage, avant son retour à l'atelier pour le montage."
+          }
+        ]
+      },
+      {
+        "date": "2026-12-15",
+        "titre": "Montage de la cellule sur le faux-châssis",
+        "texte": "La cellule d'expédition s'assemble directement sur le faux-châssis. Les chants des panneaux sont encollés, puis chaque paroi est levée au palonnier à ventouses, positionnée et maintenue par serre-joints le temps du collage. Parois latérales et face avant en place : le volume de vie du MAN TGM 18.320 est désormais visible.",
+        "photos": [
+          {
+            "image": "man-tgm-18-320-famille-r-collage-cellule",
+            "largeur": 1200,
+            "hauteur": 1600,
+            "alt": "Encollage des chants avant la pose des parois de la cellule sur le MAN TGM 18.320, atelier HDSB Expédition",
+            "legende": "Encollage des chants avant la pose des parois."
+          },
+          {
+            "image": "man-tgm-18-320-famille-r-paroi-laterale-cellule",
+            "largeur": 1200,
+            "hauteur": 1600,
+            "alt": "Paroi latérale de la cellule posée et maintenue par serre-joints pendant le collage, projet #2 HDSB Expédition",
+            "legende": "Paroi latérale posée, maintenue par serre-joints pendant le collage."
+          },
+          {
+            "image": "man-tgm-18-320-famille-r-assemblage-cellule",
+            "largeur": 1200,
+            "hauteur": 1600,
+            "alt": "Assemblage de la cellule d'expédition du MAN TGM 18.320 4x4 dans l'atelier HDSB de Sernhac : parois latérales et face avant",
+            "legende": "Parois latérales et face avant en place : la cellule prend forme."
           }
         ]
       }
