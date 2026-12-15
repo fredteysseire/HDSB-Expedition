@@ -161,8 +161,8 @@
       },
       {
         "date": "2026-12-15",
-        "titre": "Équipement du châssis : supports de pivots, graisseurs, treuil et cuve",
-        "texte": "Le châssis du MAN TGM 18.320 reçoit ses supports de pivots, boulonnés sur les longerons, qui accueilleront le faux-châssis en acier S355. Des graisseurs sont installés sur les axes des pivots pour faciliter leur entretien et préserver leur libre articulation en tout-terrain. Un treuil est intégré dans un logement dédié à l'arrière du châssis. Une cuve est logée entre les longerons du porteur, sur un support étudié et conçu par HDSB Expédition.",
+        "titre": "Équipement du châssis : supports de pivots, graisseurs, treuil et cuve d'eaux grises",
+        "texte": "Le châssis du MAN TGM 18.320 reçoit ses supports de pivots, boulonnés sur les longerons, qui accueilleront le faux-châssis en acier S355. Des graisseurs sont installés sur les axes des pivots pour faciliter leur entretien et préserver leur libre articulation en tout-terrain. Un treuil est intégré dans un logement dédié à l'arrière du châssis. La cuve d'eaux grises est logée entre les longerons du porteur, sur un support étudié et conçu par HDSB Expédition.",
         "photos": [
           {
             "image": "man-tgm-18-320-famille-r-supports-pivots",
@@ -196,8 +196,8 @@
             "image": "man-tgm-18-320-famille-r-chassis-pivots-graisseurs",
             "largeur": 1200,
             "hauteur": 1600,
-            "alt": "Cuve logée entre les longerons du MAN TGM 18.320, sur un support conçu par HDSB Expédition, support de pivot boulonné sur le longeron",
-            "legende": "La cuve logée entre les longerons du porteur, sur son support conçu par HDSB."
+            "alt": "Cuve d'eaux grises logée entre les longerons du MAN TGM 18.320, sur un support conçu par HDSB Expédition, support de pivot boulonné sur le longeron",
+            "legende": "La cuve d'eaux grises logée entre les longerons du porteur, sur son support conçu par HDSB."
           }
         ]
       }
