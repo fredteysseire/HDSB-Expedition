@@ -99,7 +99,7 @@
     "client": "Famille R",
     "page": "realisation-man-tgm-18-320-faux-chassis-pivots.html",
     "titre": "MAN TGM 18.320 4x4 sur faux-châssis acier S355 à pivots",
-    "resume": "Faux-châssis en acier S355 monté sur pivots, essai de croisement de pont, supports de pivots avec graisseurs et treuil arrière : préparation d'un poids lourd MAN TGM 18.320 4x4 en véhicule d'expédition.",
+    "resume": "Faux-châssis en acier S355 monté sur pivots, essai de croisement de pont, supports de pivots avec graisseurs et treuil arrière, puis thermolaquage : préparation d'un poids lourd MAN TGM 18.320 4x4 en véhicule d'expédition.",
     "image": "man-tgm-18-320-famille-r-faux-chassis-acier-s355",
     "largeur": 1600,
     "hauteur": 1200,
@@ -198,6 +198,20 @@
             "hauteur": 1600,
             "alt": "Cuve d'eaux grises logée entre les longerons du MAN TGM 18.320, sur un support conçu par HDSB Expédition, support de pivot boulonné sur le longeron",
             "legende": "La cuve d'eaux grises logée entre les longerons du porteur, sur son support conçu par HDSB."
+          }
+        ]
+      },
+      {
+        "date": "2026-12-15",
+        "titre": "Faux-châssis thermolaqué, prêt pour le montage",
+        "texte": "Les essais validés, le faux-châssis en acier S355 du MAN TGM 18.320 est passé au thermolaquage pour sa protection contre la corrosion. Le voici en finition noire, avant son retour à l'atelier HDSB de Sernhac pour le montage définitif sur ses pivots.",
+        "photos": [
+          {
+            "image": "man-tgm-18-320-famille-r-faux-chassis-thermolaque",
+            "largeur": 1200,
+            "hauteur": 1600,
+            "alt": "Faux-châssis acier thermolaqué noir du MAN TGM 18.320 4x4, projet #2 HDSB Expédition, avant retour à l'atelier pour montage",
+            "legende": "Le faux-châssis après thermolaquage, avant son retour à l'atelier pour le montage."
           }
         ]
       }

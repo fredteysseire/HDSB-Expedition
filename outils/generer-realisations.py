@@ -136,7 +136,8 @@ def flux_actualites(realisations, annonces):
                           'categorie': f'Chantier {identifiant(r)}',
                           'titre': f'{identifiant(r)} · {s["titre"]}', 'texte': resume(s['texte']),
                           'lien': f'{r["page"]}#etape-{n}', 'photo': (s.get('photos') or [None])[0]})
-    return sorted(items, key=lambda i: i['date'], reverse=True)
+    # À date égale, l'étape ajoutée en dernier apparaît en premier.
+    return sorted(reversed(items), key=lambda i: i['date'], reverse=True)
 
 
 def carte_actu(a):
