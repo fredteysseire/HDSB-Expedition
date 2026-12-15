@@ -257,7 +257,7 @@
     "client": "Famille M",
     "page": "realisation-man-le-220-vehicule-expedition-occasion.html",
     "titre": "MAN LE 220 d'occasion transformé en véhicule d'expédition",
-    "resume": "Une ancienne saleuse restaurée devient véhicule d'expédition : faux-châssis, cellule, fenêtres Outbound, coffres de rangement et galerie de toit.",
+    "resume": "Un camion d'occasion, ancienne saleuse, remis en état puis transformé en véhicule d'expédition : garnitures de cabine, faux-châssis, cellule, fenêtres Outbound, coffres et galerie de toit.",
     "image": "man-le-220-famille-m-livraison-porte-char",
     "largeur": 1200,
     "hauteur": 1600,
@@ -289,6 +289,41 @@
           }
         ],
         "date_libelle": "Été 2026"
+      },
+      {
+        "date": "2026-12-15",
+        "titre": "Cabine d'occasion : remontage des garnitures intérieures",
+        "texte": "Le MAN LE 220 est entré dans l'atelier et sa cabine retrouve ses garnitures intérieures : panneaux de porte, poste de conduite, habillages. Un camion d'occasion bien remis en état est une excellente base pour un véhicule d'expédition, et HDSB Expédition intervient sur les porteurs d'occasion comme sur les neufs.",
+        "photos": [
+          {
+            "image": "man-le-220-famille-m-camion-occasion-atelier",
+            "largeur": 1200,
+            "hauteur": 1600,
+            "alt": "Camion MAN LE 220 d'occasion dans l'atelier HDSB Expédition à Sernhac, cabine et châssis avant aménagement",
+            "legende": "Le MAN LE 220 d'occasion dans notre atelier de Sernhac."
+          },
+          {
+            "image": "man-le-220-famille-m-poste-de-conduite",
+            "largeur": 1200,
+            "hauteur": 1600,
+            "alt": "Poste de conduite d'origine du MAN LE 220 d'occasion après remontage des garnitures intérieures, projet #3 HDSB",
+            "legende": "Le poste de conduite d'origine, garnitures remontées."
+          },
+          {
+            "image": "man-le-220-famille-m-garniture-porte",
+            "largeur": 1200,
+            "hauteur": 1600,
+            "alt": "Garniture intérieure de porte remontée sur la cabine du MAN LE 220 d'occasion, atelier HDSB Expédition",
+            "legende": "Garniture de porte remise en place."
+          },
+          {
+            "image": "man-le-220-famille-m-cabine-interieur",
+            "largeur": 1200,
+            "hauteur": 1600,
+            "alt": "Intérieur de la cabine du MAN LE 220 d'occasion remise en état, vue sur l'atelier HDSB Expédition",
+            "legende": "Depuis la cabine, vue sur l'atelier."
+          }
+        ]
       }
     ]
   }
