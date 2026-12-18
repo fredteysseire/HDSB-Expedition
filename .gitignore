@@ -4,3 +4,4 @@
 /api/data/messages-non-envoyes.txt
 /api/data/messages-suspects.txt
 .DS_Store
+/api/data/stats-*.json
