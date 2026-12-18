@@ -1,4 +1,4 @@
-// Comportements du site HDSB Expédition (aucune dépendance, aucun traceur).
+// Comportements du site HDSB Expédition (aucune dépendance, aucun traceur publicitaire).
 (function () {
   // Menu mobile
   const toggle = document.querySelector('.nav-toggle');
@@ -76,4 +76,17 @@
       }
     });
   }
+  // Mesure d'audience sans cookie (api/mesure.php) : page vue, et à l'arrivée sur le site,
+  // la source (paramètre utm_source ou domaine d'origine). Aucune donnée stockée sur l'appareil.
+  try {
+    if (navigator.sendBeacon && /^https?:$/.test(location.protocol)) {
+      let refHote = '';
+      try { refHote = document.referrer ? new URL(document.referrer).hostname : ''; } catch (err) { /* ignoré */ }
+      const entree = refHote !== location.hostname;
+      const utm = new URLSearchParams(location.search).get('utm_source') || '';
+      navigator.sendBeacon('/api/mesure.php', JSON.stringify({
+        p: location.pathname, r: entree ? refHote : '', s: entree ? utm : '', e: entree ? 1 : 0
+      }));
+    }
+  } catch (err) { /* la mesure ne doit jamais gêner la navigation */ }
 })();
