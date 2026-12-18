@@ -972,3 +972,26 @@ form .row { display: grid; grid-template-columns: 1fr 1fr; gap: 0 20px; }
 .event-photos img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: var(--radius); background: var(--mist); }
 .event-photos figcaption { margin-top: 6px; font-size: 0.78rem; color: var(--muted); }
 .events-past .event:has(.event-photos) { opacity: 1; }
+
+/* ---------- Guides ---------- */
+.guide { padding: 56px 0 72px; }
+.guide-body > * { max-width: 760px; }
+.guide-body h2 { margin-top: 2.6rem; }
+.guide-body p, .guide-body li { max-width: 70ch; }
+.guide-body figure { margin: 1.8rem 0; }
+.guide-body figure img { width: 100%; max-height: 560px; object-fit: cover; border-radius: var(--radius); background: var(--mist); }
+.guide-body figcaption { margin-top: 10px; font-size: 0.85rem; color: var(--muted); }
+.en-bref { background: var(--paper); border-left: 4px solid var(--nogaro); border-radius: var(--radius); padding: 20px 24px; }
+.en-bref h2 { margin: 0 0 0.6rem; font-size: 1.1rem; }
+.en-bref ul { margin: 0; padding-left: 1.1rem; }
+.en-bref li + li { margin-top: 0.4rem; }
+.pour-contre { list-style: none; padding: 0; }
+.pour-contre li + li { margin-top: 0.5rem; }
+.guide-body ol li + li { margin-top: 0.4rem; }
+.table-scroll { overflow-x: auto; }
+.comparatif { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.comparatif th, .comparatif td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.comparatif thead th { color: var(--ink); }
+.comparatif tbody th { color: var(--ink-soft); font-weight: 600; }
+.guide-body .faq-list { margin-top: 1rem; }
+.guides-lien { margin-top: 1rem; }
