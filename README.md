@@ -39,6 +39,18 @@ Apache/PHP. Aucun cookie, aucun traceur, aucune police externe.
   s'affiche jusqu'au 15 novembre 2026 inclus puis se masque. Pour le salon suivant, changer le
   texte et la date `data-until`.
 
+## Versions anglaise et allemande
+
+Les dossiers `en/` et `de/` sont générés à partir des pages françaises : ne pas les modifier à la main.
+
+1. Modifier la page française (ou lancer `outils/generer-realisations.py`).
+2. Lancer `python3 outils/traduire.py` : il régénère les 18 pages, les drapeaux, les balises
+   `hreflang` et le `sitemap.xml`, puis liste les textes français sans traduction.
+3. Ajouter ces textes dans `traductions/en.json` et `traductions/de.json`, puis relancer.
+
+Dates, libellés de projet et extraits sont traduits automatiquement. Le formulaire transmet la langue
+du visiteur et garde les choix en français dans l'email reçu.
+
 ## Déploiement
 
 Mise en ligne automatique par l'intégration Git d'OVH : la branche `main` de ce dépôt est publiée

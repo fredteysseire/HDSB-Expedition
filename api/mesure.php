@@ -27,9 +27,9 @@ if (!is_array($d)) {
     exit;
 }
 
-// Page : uniquement un chemin du site (/, /page.html).
+// Page : uniquement un chemin du site (/, /page.html, /en/page.html).
 $page = (string)($d['p'] ?? '');
-if (!preg_match('#^/([a-z0-9-]{1,90}\.html)?$#', $page)) {
+if (!preg_match('#^/((en|de)/)?([a-z0-9-]{1,90}\.html)?$#', $page)) {
     http_response_code(400);
     exit;
 }

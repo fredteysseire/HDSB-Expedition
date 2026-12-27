@@ -19,7 +19,10 @@ $dataDir = __DIR__ . '/data';
 // Redirection relative à la racine : le navigateur garde le domaine et le protocole de la page
 // (http ou https), ce qui évite toute erreur tant que le certificat SSL n'est pas actif.
 function retour($page) {
-    header('Location: /' . $page, true, 303);
+    // Versions anglaise et allemande : même page dans /en/ ou /de/.
+    $langue = $_POST['langue'] ?? '';
+    $dossier = in_array($langue, ['en', 'de'], true) ? $langue . '/' : '';
+    header('Location: /' . $dossier . $page, true, 303);
     exit;
 }
 
@@ -60,7 +63,11 @@ if ($nom === '' || $prenom === '' || !filter_var($email, FILTER_VALIDATE_EMAIL) 
     retour('contact.html?envoi=erreur#contact-form');
 }
 
+$langues = ['en' => 'anglais', 'de' => 'allemand'];
+$langue = $langues[$_POST['langue'] ?? ''] ?? 'français';
+
 $corps = "Nouvelle demande depuis le site hdsb-xp.com\n\n"
+    . "Langue du visiteur : $langue\n"
     . "Nom : $nom\n"
     . "Prénom : $prenom\n"
     . "Email : $email\n"
