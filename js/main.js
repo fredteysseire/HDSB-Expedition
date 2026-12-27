@@ -1,5 +1,9 @@
 // Comportements du site HDSB Expédition (aucune dépendance, aucun traceur publicitaire).
 (function () {
+  const TEXTES = {
+    fr: ['Envoi en cours…'], en: ['Sending…'], de: ['Wird gesendet…']
+  }[document.documentElement.lang] || ['Envoi en cours…'];
+
   // Menu mobile
   const toggle = document.querySelector('.nav-toggle');
   const nav = document.getElementById('nav-links');
@@ -51,6 +55,7 @@
       formError.hidden = false;
     }
     const submitBtn = form.querySelector('button[type="submit"]');
+    const libelle = submitBtn ? submitBtn.textContent : '';
     // Anti-robots : temps passé sur la page, vérifié par api/contact.php (les robots postent
     // directement sur le script sans afficher la page).
     const shownAt = Date.now();
@@ -65,14 +70,14 @@
       verif.value = String(Date.now() - shownAt);
       if (submitBtn) {
         submitBtn.disabled = true;
-        submitBtn.textContent = 'Envoi en cours…';
+        submitBtn.textContent = TEXTES[0];
       }
     });
     // Retour arrière vers une page restée en cache : réactive le bouton.
     window.addEventListener('pageshow', (e) => {
       if (e.persisted && submitBtn) {
         submitBtn.disabled = false;
-        submitBtn.textContent = 'Envoyer ma demande';
+        submitBtn.textContent = libelle;
       }
     });
   }

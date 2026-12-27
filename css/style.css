@@ -163,6 +163,11 @@ section[id] { scroll-margin-top: 72px; }
 .header-ig { display: flex; flex: none; border-radius: 7px; transition: transform 0.2s; }
 .header-ig:hover { transform: scale(1.08); }
 .header-ig svg { display: block; }
+/* Drapeaux : autres langues du site (générés par outils/traduire.py) */
+.langues { display: flex; flex: none; gap: 4px; }
+.langues a { display: grid; place-items: center; width: 35px; height: 44px; }
+.langues svg { display: block; border-radius: 3px; box-shadow: 0 0 0 1px var(--line-strong); transition: transform 0.2s; }
+.langues a:hover svg { transform: scale(1.12); }
 .logo img { height: 42px; width: auto; }
 
 .nav-links { display: flex; align-items: center; gap: 32px; }
@@ -187,6 +192,14 @@ section[id] { scroll-margin-top: 72px; }
   color: var(--ink);
   cursor: pointer;
   padding: 8px;
+}
+
+/* Écrans intermédiaires : menu resserré pour laisser la place aux drapeaux */
+@media (min-width: 1001px) and (max-width: 1220px) {
+  .site-header .wrap { gap: 16px; }
+  .nav-links { gap: 18px; }
+  .nav-links a { font-size: 0.74rem; letter-spacing: 0.09em; white-space: nowrap; }
+  .nav-links .btn { padding: 11px 14px; }
 }
 
 /* Menu replié (hamburger) sous 1000 px : au-delà, les libellés tiennent sur une ligne */
